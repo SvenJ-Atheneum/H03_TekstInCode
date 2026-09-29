@@ -1,0 +1,10 @@
+<Solution>
+  <Project Path="B3_1_EscapeTekenkunst/B3_1_EscapeTekenkunst.csproj" />
+  <Project Path="B3_2_StringInterpolatieContactblad/B3_2_StringInterpolatieContactblad.csproj" />
+  <Project Path="B3_3_Formatteren/B3_3_Formatteren.csproj" />
+  <Project Path="E3_1_FactuurGenerator/E3_1_FactuurGenerator.csproj" />
+  <Project Path="E3_2_ASCIIArtVisitekaartjeMetUNICODE/E3_2_ASCIIArtVisitekaartjeMetUNICODE.csproj" />
+  <Project Path="E3_3_SysteeminfoDashboard/E3_3_SysteeminfoDashboard.csproj" />
+  <Project Path="P3_1_MijnNaamInASCIIArt/P3_1_MijnNaamInASCIIArt.csproj" />
+  <Project Path="P3_2_VolledigConsoleDashboard/P3_2_VolledigConsoleDashboard.csproj" />
+</Solution>
